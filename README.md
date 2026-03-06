@@ -113,6 +113,17 @@ Data is used for educational/portfolio purposes under Inside Airbnb's open data 
 
 ---
 
+## AI Assistance
+
+[Claude](https://www.anthropic.com/claude) (Anthropic) was used as an AI assistant during the portfolio development of this project for:
+
+- **Notebook enhancement** — narrative markdown, sentiment analysis framing, and visualisation polish
+- **README formatting** — structure, pipeline documentation, and results tables
+
+All analysis, code logic, and written insights are my own work from the original group assignment.
+
+---
+
 ## License
 
 MIT — free to use for learning and portfolio purposes.
